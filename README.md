@@ -153,6 +153,7 @@ This section is growing; contributions of canonical, open resources are welcome.
 - [AlphaFold Protein Structure Database](https://alphafold.ebi.ac.uk) - Predicted protein structures covering a large fraction of known sequences.
 - [ChEMBL](https://www.ebi.ac.uk/chembl/) - Curated database of bioactive molecules with drug-like properties.
 - [ENCODE](https://www.encodeproject.org) - Encyclopedia of functional DNA elements across the human and mouse genomes.
+- [ichorbio Biosimilar Reference Database](https://github.com/ichorbio/biosimilar-reference-database) - Open dataset of sequences and biophysical measurements for 478 biosimilar and reference antibodies, CC BY 4.0 and archived on Zenodo.
 - [Protein Data Bank](https://www.rcsb.org) - Archive of experimentally determined three-dimensional structures of biomolecules.
 - [UniProt](https://www.uniprot.org) - Comprehensive resource of protein sequence and functional annotation.
 - [ZINC20](https://zinc20.docking.org) - Database of commercially available compounds for virtual screening.
